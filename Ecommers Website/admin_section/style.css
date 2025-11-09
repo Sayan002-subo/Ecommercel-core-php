@@ -1,0 +1,12 @@
+.logo1{
+    width: 9%;
+    height: 9%;
+}
+.admin_image{
+    width: 100px;
+    object-fit: contain;
+}
+.footer{
+    position: absolute;
+    bottom: 0;
+}
